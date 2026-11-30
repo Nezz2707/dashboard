@@ -1,0 +1,6 @@
+{
+  "name": "Cronograma UTS Fortinet – Modernización de Red",
+  "description": "Dashboard interactivo para la gestión de actividades, cronograma Gantt y modernización de infraestructura de red Fortinet Security Fabric en UTS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
